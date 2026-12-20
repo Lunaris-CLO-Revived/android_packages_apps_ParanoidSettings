@@ -22,7 +22,7 @@ import com.android.settings.R;
 import java.time.LocalTime;
 import java.time.format.DateTimeFormatter;
 
-import com.android.internal.lineage.health.HealthInterface;
+import lineageos.health.HealthInterface;
 
 public abstract class TimePreference extends CustomDialogPreference<AlertDialog> {
     private static final String TAG = TimePreference.class.getSimpleName();

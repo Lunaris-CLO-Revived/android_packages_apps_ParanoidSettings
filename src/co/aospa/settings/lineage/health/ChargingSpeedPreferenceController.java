@@ -22,7 +22,7 @@ import androidx.preference.ListPreference;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceScreen;
 
-import lineageos.health.HealthInterface;
+import com.android.internal.lineage.health.HealthInterface;
 import com.android.internal.util.ArrayUtils;
 import com.android.settings.core.BasePreferenceController;
 
